@@ -1,5 +1,11 @@
-## Hi there 👋
+## Hi, I'm Mwilu 👋
 
+I'm a Computer Science & Game Design and Development (Honours) student with interests in software development, game development and web technologies.
+
+I've built responsive websites for real clients and developed game projects using Java, unity and GameMaker.
+Currently strengthening my foundations in data structures, object-oriented programming and computer systems.
+
+Location: Ontario, Canada
 <!--
 **mwilu-s/mwilu-s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
